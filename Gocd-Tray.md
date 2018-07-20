@@ -1,4 +1,4 @@
-* Windows System Tray application to show go.cd pipeline status
+Windows System Tray application to show go.cd pipeline status
 
 ### Design Goals 
 
