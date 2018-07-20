@@ -10,5 +10,8 @@
 ### Feature List
 
 * Alpha
-* [Done] Basic operation showing list of pipelines and their status
-* [Done] Tray showing overall status
+  * [Done] Basic operation showing list of pipelines and their status
+  * [Done] Tray showing overall status
+
+* Beta
+  * [InProgress] UI
