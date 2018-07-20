@@ -14,4 +14,20 @@
   * [Done] Tray showing overall status
 
 * Beta
-  * [InProgress] UI
+  * [Done] Dark theme
+  * [Done] fontawesome glyphs
+  * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
+  * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
+  * [ToDo] Make tray icon be a font awesome glyph
+  * [ToDo] Installer - needs to startup automatically on reboot
+  * [ToDo] Build and test in appveyor
+  * [ToDo] Auto detect new versions
+  * [ToDo] Configure go.cd connection.  Secure storage of credentials
+  * [ToDo] Crash report
+  * [ToDO] Double click to open website in correct place
+
+* Later
+  * Flash screen when you break build
+  * Force build from the tray
+  * Hide builds not interested in
+  * Object style rows in tray, so can show more detailed information
