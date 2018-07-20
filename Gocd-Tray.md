@@ -34,9 +34,9 @@ Windows System Tray application to show go.cd pipeline status
   * Auto detect new versions available
 
 ### Theme
-Black background 40,44,49
-White text 250,250,250
-Green tick 0,128,0
-Red 149,66,29
-Yellow 255, 216, 0
-Grey 174,174,174
+* Black background 40,44,49
+* White text 250,250,250
+* Green tick 0,128,0
+* Red 149,66,29
+* Yellow 255, 216, 0
+* Grey 174,174,174
