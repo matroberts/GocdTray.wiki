@@ -24,6 +24,7 @@ Windows System Tray application to show go.cd pipeline status
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
   * [ToDo] Installer - needs to startup automatically on reboot
+    * click once deploy? https://github.com/BlythMeister/Gallifrey/wiki/Click-Once-Deployment-In-GitHub
   * [ToDo] Build and test in appveyor
   * [ToDo] Auto detect new versions
   * [ToDo] Configure go.cd connection.  Secure storage of credentials
