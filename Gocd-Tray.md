@@ -17,6 +17,7 @@ Windows System Tray application to show go.cd pipeline status
   * [Done] Dark theme
   * [Done] fontawesome glyphs
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
+  * [ToDo] Dark theme on sort dropdown
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
   * [ToDo] Installer - needs to startup automatically on reboot
