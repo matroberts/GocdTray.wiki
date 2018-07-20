@@ -31,3 +31,4 @@ Windows System Tray application to show go.cd pipeline status
   * Force build from the tray
   * Hide builds not interested in
   * Object style rows in tray, so can show more detailed information
+  * Auto detect new versions available
