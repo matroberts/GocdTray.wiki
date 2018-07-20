@@ -26,6 +26,7 @@ Windows System Tray application to show go.cd pipeline status
   * [ToDo] Installer - needs to startup automatically on reboot
     * click once deploy? https://github.com/BlythMeister/Gallifrey/wiki/Click-Once-Deployment-In-GitHub
     * https://refactorsaurusrex.com/post/2015/how-to-host-a-clickonce-installer-on-github/
+    * https://stackoverflow.com/questions/401816/how-can-i-make-a-click-once-deployed-app-run-at-startup
   * [ToDo] Build and test in appveyor
   * [ToDo] Auto detect new versions
   * [ToDo] Configure go.cd connection.  Secure storage of credentials
