@@ -18,6 +18,7 @@ Windows System Tray application to show go.cd pipeline status
     * [ToDo] Dark theme on sort dropdown
     * [ToDo] Pipeline window dark theme on window title bar, with just a minimise button
     * [ToDo] Pipeline window should not appear task bar
+    * [ToDo] Dark theme on about box
   * [Done] fontawesome glyphs
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
