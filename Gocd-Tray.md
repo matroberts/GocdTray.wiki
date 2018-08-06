@@ -34,6 +34,7 @@ Windows System Tray application to show go.cd pipeline status
   * [ToDO] Double click to open website in correct place
 
 * Later
+  * Show paused builds
   * Flash screen when you break build
   * Force build from the tray
   * Hide builds not interested in
