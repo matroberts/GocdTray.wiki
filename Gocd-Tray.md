@@ -21,15 +21,20 @@ Windows System Tray application to show go.cd pipeline status
     * [ToDo] Dark theme on about box
   * [Done] fontawesome glyphs
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
+  * [Done] Build and test in appveyor
+  * [Done] Click Once Deploy
+    * https://dustinoprea.com/2016/05/09/creating-a-clickonce-application-in-visual-studio-2015/
+    * https://refactorsaurusrex.com/post/2015/how-to-host-a-clickonce-installer-on-github/
+    * https://www.jdibble.co.uk/blog/building-and-deploying-clickonce-applications-with-appveyor/
+  * [ToDo] More deploy stuff
+    * pfx file - currently not signed.  would a test cert be better?
+    * is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
+    * can i set the dll versions in appveyor too?
+    * bootstrapper package seems to be the wrong version
+    * does auto update work
+  * [ToDo] Configure go.cd connection.  Secure storage of credentials
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
-  * [ToDo] Installer - needs to startup automatically on reboot
-    * click once deploy? https://github.com/BlythMeister/Gallifrey/wiki/Click-Once-Deployment-In-GitHub
-    * https://refactorsaurusrex.com/post/2015/how-to-host-a-clickonce-installer-on-github/
-    * https://stackoverflow.com/questions/401816/how-can-i-make-a-click-once-deployed-app-run-at-startup
-  * [ToDo] Build and test in appveyor
-  * [ToDo] Auto detect new versions
-  * [ToDo] Configure go.cd connection.  Secure storage of credentials
   * [ToDo] Crash report
   * [ToDO] Double click to open website in correct place
 
