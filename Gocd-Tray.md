@@ -53,3 +53,8 @@ Windows System Tray application to show go.cd pipeline status
 * Red 149,66,29
 * Yellow 255, 216, 0
 * Grey 174,174,174
+
+### Resources
+* System Tray Application using WPF https://www.codeproject.com/Articles/1173686/A-Csharp-System-Tray-Application-using-WPF-Forms
+* WPF Command Pattern with MVVM https://www.codeproject.com/Tips/813345/Basic-MVVM-and-ICommand-Usage-Example
+* WPF Styling https://docs.microsoft.com/en-us/dotnet/framework/wpf/controls/styling-and-templating
