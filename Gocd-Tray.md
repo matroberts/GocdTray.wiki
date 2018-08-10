@@ -23,9 +23,6 @@ Windows System Tray application to show go.cd pipeline status
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
   * [Done] Build and test in appveyor
   * [Done] Click Once Deploy
-    * https://dustinoprea.com/2016/05/09/creating-a-clickonce-application-in-visual-studio-2015/
-    * https://refactorsaurusrex.com/post/2015/how-to-host-a-clickonce-installer-on-github/
-    * https://www.jdibble.co.uk/blog/building-and-deploying-clickonce-applications-with-appveyor/
   * [ToDo] More deploy stuff
     * pfx file - currently not signed.  would a test cert be better?
     * is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
@@ -35,7 +32,6 @@ Windows System Tray application to show go.cd pipeline status
   * [ToDo] Configure go.cd connection.  Secure storage of credentials
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
-  * [ToDo] Crash report
   * [ToDO] Double click to open website in correct place
 
 * Later
@@ -45,6 +41,7 @@ Windows System Tray application to show go.cd pipeline status
   * Hide builds not interested in
   * Object style rows in tray, so can show more detailed information
   * Auto detect new versions available
+  * Crash report
 
 ### Theme
 * Black background 40,44,49
@@ -59,3 +56,7 @@ Windows System Tray application to show go.cd pipeline status
 * WPF Command Pattern with MVVM https://www.codeproject.com/Tips/813345/Basic-MVVM-and-ICommand-Usage-Example
 * WPF Styling https://docs.microsoft.com/en-us/dotnet/framework/wpf/controls/styling-and-templating
 * WPF Window Chrome https://stackoverflow.com/questions/6792275/how-to-create-custom-window-chrome-in-wpf/27845491#27845491
+* Click Once Deploy
+  * https://dustinoprea.com/2016/05/09/creating-a-clickonce-application-in-visual-studio-2015/
+  * https://refactorsaurusrex.com/post/2015/how-to-host-a-clickonce-installer-on-github/
+  * https://www.jdibble.co.uk/blog/building-and-deploying-clickonce-applications-with-appveyor/
