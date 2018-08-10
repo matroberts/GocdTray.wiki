@@ -23,13 +23,16 @@ Windows System Tray application to show go.cd pipeline status
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
   * [Done] Build and test in appveyor
   * [Done] Click Once Deploy
-  * [ToDo] More deploy stuff
-    * [ToDo] pfx file - currently not signed.  would a test cert be better?
+  * [Done] Configure go.cd connection.  
+  * [ToDo] More Click Once
     * [Done] is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
     * [Done] can i set the dll versions in appveyor too?
-    * [ToDo] bootstrapper package seems to be the wrong version
     * [Done] does auto update work
-  * [Done] Configure go.cd connection.  
+    * [ToDo] pfx file - currently not signed.  would a test cert be better?
+    * [ToDo] bootstrapper package seems to be the wrong version
+    * [ToDo] Icon in start menu, and not have folder
+    * [ToDo] autostart on reboot
+    * [ToDo] does tooltip text make keeping it in the gutter difficult
   * [ToDo] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
