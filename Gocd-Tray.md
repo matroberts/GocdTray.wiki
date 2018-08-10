@@ -15,10 +15,12 @@ Windows System Tray application to show go.cd pipeline status
 
 * Beta
   * [InProgress] Dark theme
+    * [Done] Pipeline window dark theme on window title bar, with just a minimise button
+    * [Done] Pipeline window should not appear task bar
+    * [Done] Dark theme on about box
     * [ToDo] Dark theme on sort dropdown
-    * [ToDo] Pipeline window dark theme on window title bar, with just a minimise button
-    * [ToDo] Pipeline window should not appear task bar
-    * [ToDo] Dark theme on about box
+    * [ToDo] Dark theme on checkbox
+    * [ToDo] Style the grid better, and get style into resources
   * [Done] fontawesome glyphs
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
   * [Done] Build and test in appveyor
@@ -28,12 +30,15 @@ Windows System Tray application to show go.cd pipeline status
     * [Done] is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
     * [Done] can i set the dll versions in appveyor too?
     * [Done] does auto update work
+    * [Done] Icon in start menu, and not have folder
+    * [Done] autostart on reboot
     * [ToDo] pfx file - currently not signed.  would a test cert be better?
     * [ToDo] bootstrapper package seems to be the wrong version
-    * [ToDo] Icon in start menu, and not have folder
-    * [ToDo] autostart on reboot
     * [ToDo] does tooltip text make keeping it in the gutter difficult
   * [ToDo] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
+  * [ToDo] Password field for password
+  * [ToDo] Test connection button
+  * [ToDo] Show connection errors somewhere
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
   * [ToDO] Double click to open website in correct place
