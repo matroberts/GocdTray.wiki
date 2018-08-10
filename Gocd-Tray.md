@@ -29,7 +29,8 @@ Windows System Tray application to show go.cd pipeline status
     * can i set the dll versions in appveyor too?
     * bootstrapper package seems to be the wrong version
     * does auto update work
-  * [ToDo] Configure go.cd connection.  Secure storage of credentials
+  * [Done] Configure go.cd connection.  
+  * [ToDo] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
   * [ToDO] Double click to open website in correct place
