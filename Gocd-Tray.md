@@ -14,15 +14,10 @@ Windows System Tray application to show go.cd pipeline status
   * [Done] Tray showing overall status
 
 * Beta
-  * [InProgress] Dark theme
-    * [Done] Pipeline window dark theme on window title bar, with just a minimise button
-    * [Done] Pipeline window should not appear task bar
-    * [Done] Dark theme on about box
-    * [ToDo] Dark theme on sort dropdown
-    * [ToDo] Dark theme on checkbox
-    * [ToDo] Style the grid better, and get style into resources
-  * [Done] fontawesome glyphs
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
+  * [Done] Double click to open website in correct place
+  * [InProgress] Dark theme
+  * [Done] fontawesome glyphs
   * [Done] Build and test in appveyor
   * [Done] Click Once Deploy
   * [Done] Configure go.cd connection.  
@@ -41,7 +36,6 @@ Windows System Tray application to show go.cd pipeline status
   * [ToDo] Show connection errors somewhere
   * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
-  * [ToDO] Double click to open website in correct place
 
 * Later
   * Show paused builds
