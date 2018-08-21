@@ -69,3 +69,7 @@ Windows System Tray application to show go.cd pipeline status
   * https://dustinoprea.com/2016/05/09/creating-a-clickonce-application-in-visual-studio-2015/
   * https://refactorsaurusrex.com/post/2015/how-to-host-a-clickonce-installer-on-github/
   * https://www.jdibble.co.uk/blog/building-and-deploying-clickonce-applications-with-appveyor/
+* Three types of WPF styling
+  * https://michaelscodingspot.com/2016/12/24/explicit-implicit-and-default-styles-in-wpf/
+* Datagrid styling
+  * https://www.codeproject.com/Articles/586132/WPF-DataGrid-Custommization-using-Style-and-Templa
