@@ -16,6 +16,7 @@ Windows System Tray application to show go.cd pipeline status
 * Beta
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
   * [Done] Double click to open website in correct place
+  * [Done] Opening position above tray.
   * [InProgress] Dark theme
   * [Done] fontawesome glyphs
   * [Done] Build and test in appveyor
@@ -34,7 +35,6 @@ Windows System Tray application to show go.cd pipeline status
   * [ToDo] Password field for password
   * [ToDo] Test connection button
   * [ToDo] Show connection errors somewhere
-  * [ToDo] Opening position above tray (not centered).  Size height to fit pipelines?
   * [ToDo] Make tray icon be a font awesome glyph
 
 * Later
@@ -67,3 +67,6 @@ Windows System Tray application to show go.cd pipeline status
   * https://michaelscodingspot.com/2016/12/24/explicit-implicit-and-default-styles-in-wpf/
 * Datagrid styling
   * https://www.codeproject.com/Articles/586132/WPF-DataGrid-Custommization-using-Style-and-Templa
+* Notification Area
+  * Need code signing to preserve the icon https://blogs.msdn.microsoft.com/asklar/2012/03/06/system-tray-notification-area-icons/
+  * Cleanup https://winaero.com/blog/fix-notification-area-system-tray-icons-are-messed-up-in-windows-10/
