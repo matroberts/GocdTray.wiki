@@ -21,13 +21,13 @@ Windows System Tray application to show go.cd pipeline status
   * [Done] fontawesome glyphs
   * [Done] Build and test in appveyor
   * [Done] Click Once Deploy
+  * [Done] autostart on reboot
   * [Done] Configure go.cd connection.  
   * [ToDo] More Click Once
     * [Done] is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
     * [Done] can i set the dll versions in appveyor too?
     * [Done] does auto update work
     * [Done] Icon in start menu, and not have folder
-    * [Done] autostart on reboot
     * [ToDo] pfx file - currently not signed.  would a test cert be better?
     * [ToDo] bootstrapper package seems to be the wrong version
     * [ToDo] does tooltip text make keeping it in the gutter difficult
