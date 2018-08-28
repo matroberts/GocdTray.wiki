@@ -17,7 +17,7 @@ Windows System Tray application to show go.cd pipeline status
   * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
   * [Done] Double click to open website in correct place
   * [Done] Opening position above tray.
-  * [InProgress] Dark theme
+  * [Done] Dark theme
   * [Done] fontawesome glyphs
   * [Done] Build and test in appveyor
   * [Done] Click Once Deploy
