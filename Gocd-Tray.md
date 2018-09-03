@@ -31,11 +31,9 @@ Windows System Tray application to show go.cd pipeline status
     * [Done] Icon in start menu, and not have folder
     * [ToDo] pfx file - currently not signed.  would a test cert be better?
     * [ToDo] bootstrapper package seems to be the wrong version
-    * [ToDo] does tooltip text make keeping it in the gutter difficult
   * [ToDo] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
   * [ToDo] Test connection button
   * [ToDo] Show connection errors somewhere
-  * [ToDo] Make tray icon be a font awesome glyph
 
 * Later
   * Show paused builds
