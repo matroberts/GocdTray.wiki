@@ -24,6 +24,7 @@ Windows System Tray application to show go.cd pipeline status
   * [Done] autostart on reboot
   * [Done] Configure go.cd connection.  
   * [Done] Password field for password
+  * [Done] Test connection button and show connection errors.
   * [ToDo] More Click Once
     * [Done] is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
     * [Done] can i set the dll versions in appveyor too?
@@ -32,8 +33,7 @@ Windows System Tray application to show go.cd pipeline status
     * [ToDo] pfx file - currently not signed.  would a test cert be better?
     * [ToDo] bootstrapper package seems to be the wrong version
   * [ToDo] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
-  * [ToDo] Test connection button
-  * [ToDo] Show connection errors somewhere
+
 
 * Later
   * Show paused builds
