@@ -10,29 +10,31 @@ Windows System Tray application to show go.cd pipeline status
 ### Feature List
 
 * Alpha
-  * [Done] Basic operation showing list of pipelines and their status
-  * [Done] Tray showing overall status
+  * [x] Basic operation showing list of pipelines and their status
+  * [x] Tray showing overall status
 
 * Beta
-  * [Done] Sorting by Build Status and A-Z.  Default to by Build Status.
-  * [Done] Double click to open website in correct place
-  * [Done] Opening position above tray.
-  * [Done] Dark theme
-  * [Done] fontawesome glyphs
-  * [Done] Build and test in appveyor
-  * [Done] Click Once Deploy
-  * [Done] autostart on reboot
-  * [Done] Configure go.cd connection.  
-  * [Done] Password field for password
-  * [Done] Test connection button and show connection errors.
-  * [ToDo] More Click Once
-    * [Done] is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
-    * [Done] can i set the dll versions in appveyor too?
-    * [Done] does auto update work
-    * [Done] Icon in start menu, and not have folder
-    * [ToDo] pfx file - currently not signed.  would a test cert be better?
-    * [ToDo] bootstrapper package seems to be the wrong version
-  * [ToDo] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
+  * [x] Sorting by Build Status and A-Z.  Default to by Build Status.
+  * [x] Double click to open website in correct place
+  * [x] Opening position above tray.
+  * [x] Dark theme
+  * [x] fontawesome glyphs
+  * [x] Build and test in appveyor
+  * [x] Click Once Deploy
+  * [x] Auto detect new versions available
+  * [x] autostart on reboot
+  * [x] Configure go.cd connection.  
+  * [x] Password field for password
+  * [x] Test connection button and show connection errors.
+  * [x] Crash report
+  * [ ] More Click Once
+    * [x] is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
+    * [x] can i set the dll versions in appveyor too?
+    * [x] does auto update work
+    * [x] Icon in start menu, and not have folder
+    * [ ] pfx file - currently not signed.  would a test cert be better?
+    * [ ] bootstrapper package seems to be the wrong version
+  * [ ] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
 
 
 * Later
@@ -41,8 +43,7 @@ Windows System Tray application to show go.cd pipeline status
   * Force build from the tray
   * Hide builds not interested in
   * Object style rows in tray, so can show more detailed information
-  * Auto detect new versions available
-  * Crash report
+
 
 ### Theme
 * Black background 40,44,49
