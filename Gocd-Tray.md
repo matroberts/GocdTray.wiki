@@ -44,15 +44,6 @@ Windows System Tray application to show go.cd pipeline status
   * Hide builds not interested in
   * Object style rows in tray, so can show more detailed information
 
-
-### Theme
-* Black background 40,44,49
-* White text 250,250,250
-* Green tick 0,128,0
-* Red 149,66,29
-* Yellow 255, 216, 0
-* Grey 174,174,174
-
 ### Resources
 * System Tray Application using WPF https://www.codeproject.com/Articles/1173686/A-Csharp-System-Tray-Application-using-WPF-Forms
 * WPF Command Pattern with MVVM https://www.codeproject.com/Tips/813345/Basic-MVVM-and-ICommand-Usage-Example
@@ -69,3 +60,5 @@ Windows System Tray application to show go.cd pipeline status
 * Notification Area
   * Need code signing to preserve the icon https://blogs.msdn.microsoft.com/asklar/2012/03/06/system-tray-notification-area-icons/
   * Cleanup https://winaero.com/blog/fix-notification-area-system-tray-icons-are-messed-up-in-windows-10/
+* Font awesome to icon converter
+  * https://gauger.io/fonticon/
