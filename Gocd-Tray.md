@@ -9,11 +9,11 @@ Windows System Tray application to show go.cd pipeline status
 
 ### Feature List
 
-* Alpha
+* Alpha (1.0)
   * [x] Basic operation showing list of pipelines and their status
   * [x] Tray showing overall status
 
-* Beta
+* Beta (1.1)
   * [x] Sorting by Build Status and A-Z.  Default to by Build Status.
   * [x] Double click to open website in correct place
   * [x] Opening position above tray.
@@ -34,15 +34,15 @@ Windows System Tray application to show go.cd pipeline status
     * [x] Icon in start menu, and not have folder
     * [ ] pfx file - currently not signed.  would a test cert be better?
     * [ ] bootstrapper package seems to be the wrong version
+
+
+
+* Later (1.2)
   * [ ] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
-
-
-* Later
-  * Show paused builds
-  * Flash screen when you break build
-  * Force build from the tray
-  * Hide builds not interested in
-  * Object style rows in tray, so can show more detailed information
+  * [ ] Show paused builds
+  * [x] Flash screen when you break build
+  * [ ] Force build from the tray
+  * [ ] Object style rows in tray, so can show more detailed information
 
 ### Resources
 * System Tray Application using WPF https://www.codeproject.com/Articles/1173686/A-Csharp-System-Tray-Application-using-WPF-Forms
