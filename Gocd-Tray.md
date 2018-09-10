@@ -19,30 +19,27 @@ Windows System Tray application to show go.cd pipeline status
   * [x] Opening position above tray.
   * [x] Dark theme
   * [x] fontawesome glyphs
-  * [x] Build and test in appveyor
+  * [x] Appveryor Build
   * [x] Click Once Deploy
+  * [x] Set version number properly
   * [x] Auto detect new versions available
   * [x] autostart on reboot
   * [x] Configure go.cd connection.  
   * [x] Password field for password
   * [x] Test connection button and show connection errors.
   * [x] Crash report
-  * [ ] More Click Once
-    * [x] is the version number really being set properly, or does the main build itself need the ApplicationVersion setting?
-    * [x] can i set the dll versions in appveyor too?
-    * [x] does auto update work
-    * [x] Icon in start menu, and not have folder
-    * [ ] pfx file - currently not signed.  would a test cert be better?
-    * [ ] bootstrapper package seems to be the wrong version
 
-
-
-* Later (1.2)
+* Gamma (1.2)
+  * [ ] bootstrapper package seems to be the wrong version
+  * [ ] pfx file - currently not signed.  would a test cert be better?
   * [ ] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
   * [ ] Show paused builds
   * [x] Flash screen when you break build
   * [ ] Force build from the tray
   * [ ] Object style rows in tray, so can show more detailed information
+
+* Later
+  * Multi go.cd sources
 
 ### Resources
 * System Tray Application using WPF https://www.codeproject.com/Articles/1173686/A-Csharp-System-Tray-Application-using-WPF-Forms
