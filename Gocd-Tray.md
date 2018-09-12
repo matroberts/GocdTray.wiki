@@ -31,13 +31,13 @@ Windows System Tray application to show go.cd pipeline status
 
 * Gamma (1.2)
   * [x] Flash screen when build breaks
+  * [x] Show paused builds
+  * [ ] Object style rows in tray, so can show more detailed information
   * [ ] Annoy build breaker
   * [ ] bootstrapper package seems to be the wrong version
   * [ ] pfx file - currently not signed.  would a test cert be better?
   * [ ] Secure storage of credentials - is it actually necessary https://weblogs.asp.net/jongalloway/encrypting-passwords-in-a-net-app-config-file
-  * [ ] Show paused builds
   * [ ] Force build from the tray
-  * [ ] Object style rows in tray, so can show more detailed information
 
 * Later
   * Multi go.cd sources
