@@ -60,3 +60,7 @@ Windows System Tray application to show go.cd pipeline status
   * Cleanup https://winaero.com/blog/fix-notification-area-system-tray-icons-are-messed-up-in-windows-10/
 * Font awesome to icon converter
   * https://gauger.io/fonticon/
+* Eigengrau
+  * https://en.m.wikipedia.org/wiki/Eigengrau
+* Hammer sound
+  * https://freesound.org/people/blukotek/sounds/337816/
